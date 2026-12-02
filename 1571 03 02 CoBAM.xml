@@ -1,0 +1,175 @@
+﻿<?xml-stylesheet type="text/xsl" href="CBAMmetadatos.xsl"?>
+<?xml-model href="PersonalizacionCoBAM.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="CoBAM15710302">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title level="s">La correspondencia de Benito Arias Montano: edición crítica digital</title>
+            <title level="a">Benito Arias Montano(Amberes) a Gisbertus Schoock [Lovaina] - 2 de marzo de 1571 </title>
+            <author>Benito Arias Montano</author>
+            <editor>Antonio Dávila Pérez</editor>
+            <respStmt>
+               <resp>Edición crítica, traducción y notas</resp>
+               <name>Antonio Dávila Pérez</name>
+            </respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <distributor>Universidad de Cádiz</distributor>
+            <address>
+               <addrLine>Avda/ Doctor Gómez Ulla, s/n, Cádiz, 11003, España</addrLine>
+            </address>
+            <idno type="CoBAM">1571 03 02</idno>
+         </publicationStmt>
+         <notesStmt>
+            <note type="abstract">In this letter BAM informs the rector of the University of Leuven, Ghisbertus Schock, about his recent meeting with the duke of Alba, during which he presented the rector’s letter and defended the University against certain accusations. He explains that the duke expressed his confidence in the institution, praised its academic reputation and integrity, and emphasised his desire to protect its prestige and good standing before the King and the wider community. The duke also commended the University’s efforts to investigate the allegations, maintain discipline among students and resolve internal conflicts, particularly the dispute between two professors of medicine. Furthermore, he encouraged harmony and moderation among the members of the academic community, stressing the importance of their continued cooperation. BAM concludes by reaffirming his personal loyalty and commitment to the University and its Rector, assuring them of his continued support and goodwill. </note>
+            <note type="incipit">Quamquam epistola domini Cornelii Reynerii a me apud Ducem relecta...</note>
+         </notesStmt>
+         <sourceDesc>
+            <listWit>
+               <witness xml:id="O">
+                  <msDesc>
+                     <msIdentifier>
+                        <country>Bélgica</country>
+                        <settlement>Bruselas</settlement>
+                        <msName>Bibliothèque royale de Belgique / Koninklijke Bibliotheek van België </msName>
+                        <altIdentifier>
+                           <idno>(O) BRB, II, 187, vol. 1, ff. 168r-169v.</idno>
+                        </altIdentifier>
+                     </msIdentifier>
+                  </msDesc>
+               </witness>
+               <witness xml:id="E1"> Diederik Lanoye, «Benito Arias Montano (1527–1598) and the University of Louvain, 1568–1576», <title>Lias</title>, 29 (2002), 23–44 (pp. 42-44). </witness>
+               <witness xml:id="E2"> J. F. Domínguez Domínguez (ed.), <title>Benito Arias Montano. Correspondencia. Tomo II (1571-1572)</title> (Madrid: Ediciones Clásicas, 2022), pp. 84-97.</witness>
+              </listWit>
+            <bibl type="inextenso" n="firstPrint">(E1) Lanoye, «Benito Arias Montano and the University of Louvain»; </bibl>
+            <bibl type="inextenso" n="secondPrint">(E2) Domínguez, <title>Correspondencia</title>, II, 84-97.</bibl>
+         </sourceDesc>
+      </fileDesc>
+       <encodingDesc>
+         <projectDesc>
+            <p>La correspondencia de Benito Arias Montano: edición crítica digital</p>
+            <p>Dirigido por Antonio Dávila Pérez.</p>
+         </projectDesc>
+         <editorialDecl>
+            <p>Documento XML codificado conforme al estándar <ref type="url" target="http://www.tei-c.org/release/doc/tei-p5-doc/es/html/index.html">TEI		P5</ref></p>
+         </editorialDecl>
+      </encodingDesc>
+      <profileDesc>
+         <particDesc>
+            <listPerson>
+               <person xml:id="AriasMontanoBenito">
+                  <note>Benito Arias Montano nació en Fregenal de la Sierra (Badajoz, España) en algún momento entre 1525 y 1527. Estudió en las universidades de Sevilla y Alcalá, donde terminó sus estudios teológicos en 1552. Ingresó en la aristocrática Orden de Santiago en 1560 y dos años más tarde fue seleccionado por el obispo de Segovia, Martín Pérez de Ayala, para formar parte de la delegación española en el Concilio de Trento. La consecuencia de su brillante participación le trajo el nombramiento como capellán de Felipe II. Sin duda, el logro más importante de BAM fue la dirección de la Biblia Regia (también conocida como la Políglota de Amberes) encargada por Felipe II al impresor Cristóbal Plantino. En 1568 se trasladó a los Países Bajos donde se dedicó principalmente a la edición y supervisión de esta colosal obra. En julio de 1576 BAM regresa a España y en marzo del año siguiente llega a El Escorial para organizar y catalogar la Real Biblioteca. Esta tarea se prolongó hasta 1592 y supuso cuatro estancias en el monasterio interrumpidas por períodos en los que se retiró a la Peña de Aracena, así como por trabajos en varios encargos oficiales. En 1592 volvió a Sevilla y permaneció en Andalucía hasta su muerte el 6 de julio de 1598.</note>
+               </person>
+               <person xml:id="SchoockGhisbertus">
+                  <note>Ghisbertus Schoock, rector de la Universidad de Lovaina en 1571.</note></person>
+               <person xml:id="AlvarezdeToledoFernando">
+                  <note>Fernando Álvarez de Toledo (1507-1582), tercer duque de Alba, llegó a Bruselas con la misión de sofocar la revuelta de Flandes. Los seis años y medio que el nuevo gobernador permaneció en aquellos Estados se dividen en tres períodos principales: represión violenta y primera guerra contra los Orangistas (1567-1568); tregua (1569-1572); y segunda guerra contra los Orangistas (1572-1573). Al iniciar su estancia en Amberes, la relación entre BAM y Alba se acerca a la amistad. BAM, como el resto de los españoles, apreció la eficacia de Alba, cuya destreza militar había detenido el progreso del Protestantismo en los Países Bajos con una clara victoria sobre los rebeldes en 1568. Desde 1568, fecha en que Alba acabó con la primera revuelta, hasta 1572, cuando estalló la segunda, BAM colaboró estrechamente con la política religiosa del gobernador: con objeto de defender el Catolicismo por todos los medios vio la luz el <title>Index expurgatorius librorum qui hoc saeculo prodierunt</title> (Amberes, 1571), ordenado por Alba y ejecutado por BAM. En su primer informe como consejero en febrero de 1571, BAM defendió la severidad de la represión de Alba, que él consideraba necesaria para detener toda clase de herejía. Cuando el duque pidió permiso para retirarse en el verano de 1571, BAM fue una de las voces que más claramente se opusieron a esa decisión (cf. Arias Montano a Zayas, 1571 02 05). A partir de 1572 la percepción que BAM tiene de la mano dura de Alba cambia de forma sustancial. Tras un evidente fracaso bélico y político, en 1573 Alba fue reemplazado en su cargo por Luis de Requesens. </note></person>
+               <person xml:id="FelipeII">
+                  <note>Felipe II, «El Prudente» (21 de mayo de 1527-13 de septiembre de 1528), en el trono desde 1556 hasta 1598.</note></person>
+               <person xml:id="GemmaCornelius">
+                  <note>Médico, astrónomo y astrólogo; el hijo mayor del catógrafo y fabricante de instrumetos matermáticos Gemma Frisio; catedrático de Medicina en Lovaina. </note></person>
+               <person xml:id="ElbertusLeoninus">
+                  <note>Leoninus, Elbertus (1520-1598), fue un destacado jurista, diplomático y hombre de Estado neerlandés del siglo XVI. </note></person>
+               <person xml:id="ReyneriCornelio">
+                  <note>Cornelio Reyneri (1525-1609), originario de Gouda (alias Goudanus) profesor en Lovaina, teólogo.</note></person>
+            </listPerson>
+         </particDesc>
+         <correspDesc>
+            <correspAction type="sent">
+               <persName>Benito Arias Montano</persName>
+               <settlement>Amberes</settlement>
+               <date when="1571-03-02">2 de marzo de 1571</date>
+            </correspAction>
+            <correspAction type="received">
+               <persName>Ghisbertus Schoock</persName>
+               <settlement>Lovaina</settlement>
+             </correspAction>
+       </correspDesc>
+                  <langUsage>
+            <language ident="la" ana="source">Latín</language>
+         </langUsage>
+         <handNotes>
+            <handNote>Benito Arias Montano</handNote>
+         </handNotes>
+         </profileDesc>
+      <revisionDesc status="approved">
+         <change who="ADP" when="2026-11-25">Etiquetado inicial; con encabezado</change>
+        </revisionDesc>
+   </teiHeader>
+   <facsimile>
+      <graphic
+         url="https://lacorrespondenciadebenitoariasmontano.online/wp-content/uploads/2026/11/BRB-Ms.-II-187-f.-168r.jpeg"
+         xml:id="foto1"/>
+      <graphic
+         url="https://lacorrespondenciadebenitoariasmontano.online/wp-content/uploads/2026/11/BRB-Ms.-II-187-f.-168v.jpeg"
+         xml:id="foto2"/>
+      <graphic
+         url="https://lacorrespondenciadebenitoariasmontano.online/wp-content/uploads/2026/11/BRB-Ms.-II-187-f.-169r.jpeg"
+         xml:id="foto3"/>
+      </facsimile>
+        <text>
+      <group>
+   <text type="source">
+          <front>
+             <p> Se nos ha conservado el original de la carta, que proviene de los herederos de Pierre-François-Xavier de Ram (1804-1865). La propia Universidad Católica de Lovaina conserva fondos relacionados con De Ram, entre ellos una colección de cartas suyas y de profesores relativas a la Universidad. De Ram no era solamente el antiguo propietario o transmisor de una colección documental; también fue un estudioso y editor de correspondencia del círculo humanístico de Arias Montano, particularmente del obispo Levino Torrencio. Por eso, la procedencia de una carta a través de sus herederos podría tener especial interés para reconstruir la historia de la conservación y transmisión de los epistolarios humanísticos de los Países Bajos. </p>
+      </front>
+      <body>
+         <div type="address">
+            <pb n="f. 169v" ed="O"/>
+            <head>[Sobrescrito:]</head>
+            <ab>Magnifico Vniversitatis Louaniensis Rectori <app><lem wit="#O #E2">d<expan><ex>omino</ex></expan> meo</lem> <rdg wit="#E1"><hi rend="italic">omisit</hi></rdg></app> in <app><lem wit="#O #E2">primis</lem> <rdg wit="#E1">primo</rdg></app> obseruando d<expan><ex>omino</ex></expan>  <name type="person" ref="#SchoockGhisbertus">Ghisberto <app><lem wit="#O #E2">Shock</lem> <rdg wit="#E1">Schock</rdg></app></name>, utriusque iuris doctori.</ab>            
+         </div>
+         <div type="main_content">
+            <pb n="f. 168r" ed="O" facs="#foto1"/>
+            <opener>S<expan><ex>alutem</ex></expan> p<expan><ex>lurimam</ex></expan>. 
+               Magnifice domine Rector:
+            </opener>
+            <p>[<hi rend="bold">1</hi>] Quamquam epistola domini <name type="person" ref="#ReyneriCornelio">Cornelii Reynerii</name> a me apud ducem <app><lem wit="#O #E2">relecta</lem> <rdg wit="#E1">relicta</rdg></app> abunde satisfactum Excellentiae Suae superioribus diebus idque a me eidem domino <name type="person">Reynerio</name> per socium illum uestrum, qui cum d<expan><ex>omino</ex></expan> <name type="person" ref="#ElbertusLeoninus">Leonino</name> <app><lem wit="#O #E2">huc</lem> <rdg wit="#E1">hunc</rdg></app> uenerat, satis aperte fuisset significatum (namque ad <app><lem wit="#O #E2">eundem</lem> <rdg wit="#E1">eumdem</rdg></app> dominum <name type="person" ref="#ReyneriCornelio">Goudanum</name> rescribere tunc mihi mille negotiis obruto non uacabat) tamen ut dominationis uestrae uoluntati morem gererem et conceptam ipsi duci opinionem de uobis confirmarem, simul etiam ut nulla in parte erga Vniuersitatis uestrae dignitatem amplificandam aut consilio uestro aut officio deessem meo, literas hodie a dominatione uestra Vniuersitatis nomine ad me destinatas hoc uesperi duci ipsi <app><lem wit="#O #E2">uiro</lem> <rdg wit="#E1">uiri</rdg></app> optimo et humanissimo ostendi, una cum testimoniis diligentiae per uos in illa causa adhibitae et uanitatis in delatione deprehensae et redargutae. Quam expositionem ipse, quantum debui et potui, officiosissima tum totius istius Academiae, tum nominis et muneris fideique dominationis uestrae singulari commendatione ornaui. [<hi rend="bold">2</hi>] Cui et orationi et expositioni meae non minus humane atque benigne ducis Excellentia respondit atque ipse expectabam, adeo ut ego, qui tantum istius Academiae honorem, dignitatem et foelicitatem ut si quis maxime mortalium omnium, <del>.</del> cupio nec humaniorem animum neque promptiorem erga uos uoluntatem uel desiderio et uoto concipere, uel testimonio euidentissimo cognoscere, uel si uobis nunc oratione indicare ut res habet uellem, tamen id uerbis assequi <app><lem wit="#O #E2">possem</lem> <rdg wit="#E1">possim</rdg></app>. </p>
+            <p>[<hi rend="bold">3</hi>] Principio enim princeps ille optimus id, quod mihi alias de suo erga bona studia et eorum cultores probos ac denique erga bonas omnes et nobiles artes, cuiusmodi pictura, sculptura architecturaque sunt, notissimum erat, apertissimis et tanto <app><lem wit="#O #E2">principe</lem> <rdg wit="#E1">principi</rdg></app> dignis sermonibus exposuit. Deinde iussit ut illius nomine ita ad dominationem uestram et omnem istam Academiam responderem, <app><lem wit="#O #E2">ac</lem> <rdg wit="#E1">ut</rdg></app> si litterae quas ego referebam non ad me, sed ad Exc<expan><ex>ellenti</ex></expan>am Suam fuissent missae; affirmaremque uobis <subst><del>eam</del><add>illam</add></subst> rem, quae delata ad se fuerat, imprimis non sibi ueram creditam fuisse; deinde si maxime ueram extitisse accideret, illius animum nihil omnino sua causa, sed uestrae <pb n="f. 168v" ed="O" facs="#foto2"/> Vniuersitatis nomine commoueri potuisse, quod nomen ille omni ex parte sanctum graue, dignum, uenerabile et, ut illius uerbis utar, exemplare et laudabile perpetuo esse exoptaret, atque omni uel leuitate uel in instituenda et assuefacienda ad bonos et honestos mores iuuentute <app><lem wit="#O #E2">negligentia</lem> <rdg wit="#E1">negligentiae</rdg></app> alienum, neque id se unquam uoluisse aut curasse, ut sibi in ea re auctoritatique suae satisfieret, sed id maxime semper, ut istius Academiae et uestrae singulorum dignitati et gratiae apud regem et apud omnes homines retinendae consuleretur, idque ob eam rem egisse, ut delatio ipsa, <app><lem wit="#O #E2">siue</lem> <rdg wit="#E1">sine</rdg></app> causa uera euaderet, <del>ad me</del> per indicem illum (quisquis fuerit) uirum alias probum et grauitatis opinione antea non carentem, ad me perferretur; quem princeps ipse sciebat istiusmodi <app><lem wit="#O #E2">quae</lem> <rdg wit="#E1">quo</rdg></app> in Vniuersitatibus agi, admitti aut etiam <app><lem wit="#O #E2">fingi</lem> <rdg wit="#E1">fungi</rdg></app> solent, rerum non ignarum et uestrae Academiae cum primis studiosissimum. Nunc uero diligentiam istam a uobis in illa re positam ipsi uehementer probari (numquam tamen desideratam sibi) assererem: probari autem non sua ipsius causa (ut dixi) sed uestra omnium, in quorum commendatione nihil omnino excipiendum esse ipse aperte <app><lem wit="#O #E2">cognosceret</lem> <rdg wit="#E1">agnosceret</rdg></app>. [<hi rend="bold">4</hi>] Haec et plura quae, cum nunc rescribere per negotia non possim, me tamen breui fortasse, Deo deducente, praesentem uobis relaturum spero, mihi ipse princeps ut uobis significarem, exposuit cum summa attestatione suae erga uestros ordines omnes et singulariter erga dominationem uestram doctoremque <name type="person" ref="#ReyneriCornelio">Reynerum</name> uoluntatis, quam ille opportuno et uobis commodissimo tempore re ipsa sit declaraturus et praesens et absens. </p>
+            <p>[<hi rend="bold">5</hi>] Haec nunc breuiter et raptim de duce uobis significare potui; de meo uero erga uestram omnem remp<expan><ex>ublicam</ex></expan> et singulos ex uobis atque erga te, magnifice Rector, animo et studio, nihil nunc aut declarari aut promitti opus esse puto, illud autem affirmare possum, neminem esse eorum, qui istic edocti educatique sunt, cui in hac parte cedere debeam. </p>
+            <p>[<hi rend="bold">6</hi>] Inter alia mihi significabat dux sibi plurimum placere quod simultates illae inter medicos professores duos, doctos alias et honestos uiros, aliquando exercitae omnino, ut audiebat, uestro, optimorum uirorum consilio et studio fuissent iam compositae, quantum uidelicet antea non nihil de <app><lem wit="#O #E2">illis</lem> <rdg wit="#E1">illlis</rdg></app> intelligere <app><lem wit="#O">displicuisset</lem> <rdg wit="#E1 #E2">displicuisse</rdg></app>. [<hi rend="bold">7</hi>] Volebat etiam ut perpetuam uobis omnibus in omni ordine concordiam et modestiam commendarem et uobis magnae utilitati et sibi et regi imprimis uoluptati maximae semper futuram, cui omnium uestrum curam esse aiebat, id quod multis acceptis literis ipse intelligeret, inter quos <name type="person" ref="#GemmaCornelius">Cornelium Gemmam</name> sibi a rege <pb n="f. 169r" ed="O" facs="#foto3"/> uehementer commendatum dicebat. 
+            </p>
+            <closer><salute>[<hi rend="bold">8</hi>] Vale, magnifice domine <app><lem wit="#O #E2">Rector</lem> <rdg wit="#E2">Rectore</rdg></app>, et me tuum esse et omnium uestrum tibi persuadeto</salute>. <name type="place">Antuerpiae</name>. <date when="1571-03-02">6 Non<expan><ex>as</ex></expan> Martii 1571</date>. 
+               Dignitatis et amplitudinis uestrae studiosissimus, 
+               <signed> <name type="person" ref="#AriasMontanoBenito">B<expan><ex>enedictus</ex></expan> Arias Montanus</name> تلميد </signed></closer>
+   </div>
+      </body>
+      </text>
+      <text type="translation">
+         <body>
+            <div type="address">
+               <pb n="f. 169v" ed="O"/>
+               <head>[Sobrescrito:]</head>
+               <ab>Al Rector Magnífico de la Universidad de Lovaina mi Señor muy respetable entre los primeros don Ghisbert Shock,<ref target="#note1" xml:id="reference1">1</ref> doctor en ambos Derechos. </ab>            
+            </div>
+            <div type="main_content">
+            <pb n="f. 168r" ed="O" facs="#foto1"/>
+               <opener>Un cordial saludo. 
+                  Magnífico señor Rector:
+            </opener>
+               <p>[<hi rend="bold">1</hi>] Aunque la carta del señor Cornelio Reynerio,<ref target="#note2" xml:id="reference2">2</ref> que yo había vuelto a leer ante el duque, había satisfecho sobradamente a Su Excelencia en días pasados, y esto mismo se le había comunicado con suficiente claridad al propio señor Reynerio por medio de aquel compañero vuestro que había venido aquí con el señor Leonino<ref target="#note3" xml:id="reference3">3</ref> –pues entonces, abrumado como estaba por mil ocupaciones, no tuve ocasión de escribir de nuevo al señor Goudano sobre este asunto–, sin embargo, para atender a la voluntad de vuestra señoría y confirmar la buena opinión que el propio duque se había formado de vos, y también para no faltar en nada, ni con mi consejo ni con mi actuación, a cuanto pudiera contribuir al engrandecimiento de la dignidad de vuestra Universidad, hoy mismo, al anochecer, he mostrado al propio duque, hombre excelente y sumamente afable, la carta que vuestra señoría me había enviado hoy en nombre de la Universidad,<ref target="#note4" xml:id="reference4">4</ref> junto con las pruebas de la diligencia que habéis puesto en este asunto y de la falsedad de la denuncia, que ha quedado descubierta y refutada. Expuse todo ello, en la medida en que debía y podía hacerlo, con la más encendida defensa y elogio tanto de esa Universidad en su conjunto como del nombre, la función y la lealtad de vuestra señoría. [<hi rend="bold">2</hi>] Su Excelencia el duque respondió a mi exposición y a mis palabras con tanta amabilidad y benevolencia, e incluso más de lo que yo esperaba, que, aunque deseo el honor, la dignidad y la prosperidad de esa Academia tanto como pueda desearlos cualquier otro mortal, no podría concebir una disposición de ánimo más favorable hacia vosotros ni una voluntad más pronta a complaceros; tampoco podría reconocerlas mediante una prueba más evidente ni, si quisiera ahora expresaros verbalmente lo sucedido tal como fue, conseguiría hacerlo con palabras. </p>
+               <p>[<hi rend="bold">3</hi>] En primer lugar, aquel excelente príncipe expuso con toda claridad –y con la amplitud de expresión propia de un príncipe de su categoría– algo que yo ya conocía perfectamente por otras ocasiones: su estima por los buenos estudios y por quienes los cultivan honestamente, así como por todas las artes nobles y excelentes, entre las que se cuentan la pintura, la escultura y la arquitectura. A continuación, me ordenó que respondiera en su nombre a vuestra señoría y a toda esa Universidad como si las cartas que yo le había presentado no hubieran sido dirigidas a mí, sino a Su Excelencia misma. Debía aseguraros, en primer lugar, que no había dado crédito a la veracidad de aquel asunto que le había sido denunciado; y, en segundo lugar, que, aun en el caso de que resultase ser cierto, su ánimo no se habría visto afectado en absoluto por consideración a sí mismo, sino únicamente en nombre de vuestra <pb n="f. 168v" ed="O" facs="#foto2"/> Universidad, cuyo nombre deseaba que permaneciese siempre, en todos sus aspectos, íntegro, respetable, digno y venerable y, por emplear sus propias palabras, ejemplar y digno de alabanza. Añadió que le era completamente ajeno todo cuanto pudiera suponer ligereza o negligencia en la formación de los jóvenes y en su educación en las buenas y honradas costumbres. Que nunca había pretendido ni procurado satisfacer en este asunto sus propios intereses ni salvaguardar su autoridad, sino que su principal preocupación había sido siempre velar por la conservación de la dignidad y el prestigio de esa Universidad y de cada uno de vosotros, tanto ante el Rey como ante todos los hombres. Y que precisamente por esta razón había dispuesto que aquella denuncia, aun en el caso de que resultase fundada, le fuese comunicada por medio de aquel informante –quienquiera que fuese–, hombre que hasta entonces había gozado de buena reputación y no había carecido de fama de seriedad, y que el propio Príncipe sabía que estaba familiarizado con las cuestiones que suelen tratarse, admitirse e incluso inventarse en las universidades, y que, además, era particularmente favorable a vuestra Universidad. Por otra parte, debía aseguraros que él aprobaba vivamente la diligencia que habíais puesto en este asunto, aunque nunca la había reclamado. Y que la aprobaba, como ya he dicho, no por consideración a sí mismo, sino en interés de todas vuestras mercedes, pues reconocía expresamente que no había nada que objetar en cuanto al mérito de aquellos a quienes él mismo estaba dispuesto a recomendar. [<hi rend="bold">4</hi>] Esto y otras muchas cosas que, debido a mis ocupaciones, no puedo ahora referiros por escrito, pero que espero poder comunicaros personalmente dentro de poco, si Dios guía mis pasos, me las expuso el propio Príncipe para que os las hiciera saber. Lo hizo con las más firmes manifestaciones de su buena disposición hacia todos los miembros de vuestra corporación y, de manera particular, hacia vuestra señoría y el doctor Reynerio. Una disposición que, llegado el momento oportuno y más conveniente para vosotros, manifestará con hechos, tanto en vuestra presencia como en vuestra ausencia. </p>
+               <p>[<hi rend="bold">5</hi>] Esto es lo que he podido comunicaros ahora, brevemente y de manera apresurada, acerca del duque. En cuanto a mis sentimientos y mi compromiso hacia vuestra comunidad universitaria en su conjunto, hacia cada uno de vuestras mercedes y, en particular, hacia vos, magnífico Rector, no considero necesario hacer ahora ninguna declaración ni promesa. Sí puedo asegurar, sin embargo, que no hay entre quienes han recibido allí su formación y educación nadie a quien deba ceder en este aspecto.  </p>
+               <p>[<hi rend="bold">6</hi>] Entre otras cosas, el duque me manifestó cuánto le complacía saber que las desavenencias que habían existido tiempo atrás entre dos profesores de Medicina, hombres doctos y por lo demás honestos, habían quedado ya completamente resueltas, según había tenido noticia, gracias al consejo y a los buenos oficios de vuestros excelentes colegas. Añadió que anteriormente le había desagradado bastante tener conocimiento de aquellas disputas. [<hi rend="bold">7</hi>] Quería también que os recomendase a todas vuestras mercedes, cualquiera que fuese vuestro rango, que mantuvieseis siempre una concordia y una moderación inquebrantables, pues ello sería de gran utilidad para vuestras mercedes y constituiría, sobre todo, motivo de enorme satisfacción tanto para él como para el Rey. Afirmaba que ambos se preocupaban por todas vuestras mercedes, algo que, según decía, podía comprobar por las numerosas cartas que recibía. Entre quienes le habían escrito mencionó a Cornelio Gemma, de quien señaló que había recibido una recomendación <pb n="f. 169r" ed="O" facs="#foto3"/> muy encarecida del propio Rey.   
+            </p>
+               <closer>[<hi rend="bold">8</hi>] Adiós, Magnífico Señor Rector, y tened por seguro que soy suyo y de todas vuestras mercedes. Amberes, 2 de marzo de 1571. 
+                  Devotísimo servidor de su dignidad y grandeza,
+                  <signed> Benito Arias Montano تلميد </signed></closer>
+            </div>
+         </body>
+                <back>
+            <div type="notes">
+               <note type="footnote" xml:id="note1">
+                  <ref target="#reference1">1</ref> Gijsbertus Schoock, también escrito Gijsbert Schook o Schoock, fue un sacerdote y jurista neerlandés, natural de Zaltbommel, que desarrolló su carrera académica en la Universidad de Lovaina durante la segunda mitad del siglo XVI. En 1562 fue nombrado presidente del Colegio de San Ivo (Sint-Ivo), institución universitaria destinada a estudiantes de Derecho, responsabilidad que desempeñó durante tres años. Posteriormente, el 2 de julio de 1565, recibió el gobierno del Colegio de San Donaciano (Sint-Donatiaan), también vinculado a la formación de estudiantes de leyes. Su trayectoria académica culminó con la obtención del grado de doctor en ambos Derechos (utriusque iuris), el 5 de junio de 1570, distinción que acreditaba su formación tanto en Derecho civil como en Derecho canónico. En 1571 fue elegido rector magnífico de la Universidad de Lovaina. Su mandato se desarrolló en un periodo de importantes transformaciones políticas, religiosas y académicas en los Países Bajos. Falleció víctima de la peste a comienzos de septiembre de 1573, en el colegio cuya dirección ejercía. Cf. P. J. Blok y P. C. Molhuysen (eds.), <title>NNBW</title>, VI (Leiden, 1924), voz «<ref target="https://bit.ly/4tiDLYp">Schook, Gijsbertus</ref>», redactada por J. Fruytier.</note>   
+            <note type="footnote" xml:id="note2">
+               <ref target="#reference2">2</ref> Carta de <ref target="https://lacorrespondenciadebenitoariasmontano.online/es_es/reyneri-goudano-cornelio/">Cornelio Reinery Goudano</ref> a BAM no localizada.</note> 
+               <note type="footnote" xml:id="note3">
+                  <ref target="#reference3">3</ref> Elbertus Leoninus (1519/1520-1598), cuyo nombre original era Albert de Leeuw, nació en Zaltbommel (actual Países Bajos) hacia 1519 o 1520 y falleció en Arnhem en 1598. Fue un destacado jurista, diplomático y hombre de Estado neerlandés del siglo XVI. Estudió Derecho en la Universidad de Lovaina, donde obtuvo el doctorado en ambos Derechos (utriusque iuris) en 1550. En 1548 fue nombrado profesor de Derecho canónico y, en 1560, sucedió a Gabriel Mudaeus como primer profesor de Derecho civil. Su prestigio académico le llevó a desempeñar importantes funciones de asesoramiento político. Participó activamente en la vida diplomática de los Países Bajos y fue uno de los firmantes de la Pacificación de Gante de 1576, durante la revuelta contra la Monarquía Hispánica. En 1581 abandonó su carrera universitaria y fue nombrado canciller del ducado de Güeldres, cargo desde el que intervino en los asuntos políticos y administrativos del territorio. Entre sus publicaciones destaca <title>Centuria consiliorum</title> (1584), colección de dictámenes jurídicos que refleja su experiencia como jurista y consejero. Su trayectoria constituye un ejemplo de la estrecha relación entre universidad, Derecho y diplomacia en los Países Bajos del siglo XVI. Cf. P. J. Blok y P. C. Molhuysen (eds.), <title>NNBW</title>, III (1914), voz «<ref target="https://bit.ly/4j1HWV9">Leoninus, Elbertus</ref>»;  A. J. van der Aa: <ref target="https://bit.ly/4tlj9P5">BWN</ref>, vol. XI (1865). </note>     
+               <note type="footnote" xml:id="note4">
+                  <ref target="#reference4">4</ref> Carta del rector Schoock a BAM no localizada.</note> 
+            </div>
+          </back>
+   </text>
+      </group>
+   </text>
+</TEI>
