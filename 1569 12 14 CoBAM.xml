@@ -30,7 +30,7 @@
                <witness xml:id="C1">
                   <msDesc>
                      <msIdentifier>
-                        <country>Germany</country>
+                        <country>Alemania</country>
                         <settlement>Hamburg</settlement>
                         <msName>Staats- und Universitätsbibliothek Hamburg</msName>
                         <altIdentifier>
@@ -42,8 +42,8 @@
                <witness xml:id="C2">
                   <msDesc>
                      <msIdentifier>
-                        <country>Bélgica</country>
-                        <settlement>Bruselas</settlement>
+                        <country>Belgium</country>
+                        <settlement>Brussels</settlement>
                         <msName>Archives Générales du Royaume/Algemeen Rijksarchief</msName>
                         <altIdentifier>
                            <idno>(C2) Manuscrits Divers 187, f. 76v-77r; </idno>
@@ -54,8 +54,8 @@
                <witness xml:id="C3">
                   <msDesc>
                      <msIdentifier>
-                        <country>Bélgica</country>
-                        <settlement>Bruselas</settlement>
+                        <country>Belgium</country>
+                        <settlement>Brussels</settlement>
                         <msName>Bibliothèque royale de Belgique / Koninklijke Bibliotheek van België</msName>
                         <altIdentifier>
                            <idno>(C3) Ms. 7400/113, f. 146r-r.</idno>
